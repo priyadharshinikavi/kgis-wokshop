@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+<radialGradient id="rim" cx="45%" cy="38%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".75" stop-color="#eef1f7"/><stop offset="1" stop-color="#c9cfdd"/></radialGradient>
+<radialGradient id="well" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#5b21b6"/></radialGradient>
+</defs>
+<circle cx="200" cy="200" r="194" fill="url(#rim)"/>
+<circle cx="200" cy="200" r="194" fill="none" stroke="#0b1a4a" stroke-opacity=".12" stroke-width="2"/>
+<circle cx="200" cy="200" r="150" fill="#0b1a4a" fill-opacity=".08"/>
+<circle cx="200" cy="203" r="142" fill="url(#well)"/>
+<circle cx="200" cy="203" r="142" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+<rect x="122" y="130" width="156" height="42" rx="21" fill="#fff"/><text x="200" y="158" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#5b21b6">BUTTON</text><rect x="124" y="196" width="72" height="38" rx="19" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="6"/><circle cx="177" cy="215" r="13" fill="#fff"/><rect x="226" y="194" width="42" height="42" rx="9" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="6"/><path d="M235 215l9 9 16-18" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="6"/><path d="M128 262h144" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="6"/><circle cx="190" cy="262" r="12" fill="#fff"/>
+<ellipse cx="140" cy="110" rx="70" ry="26" fill="#fff" opacity=".22" transform="rotate(-28 140 110)"/>
+</svg>

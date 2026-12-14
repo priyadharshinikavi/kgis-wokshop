@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+<radialGradient id="rim" cx="45%" cy="38%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".75" stop-color="#eef1f7"/><stop offset="1" stop-color="#c9cfdd"/></radialGradient>
+<radialGradient id="well" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#1e40af"/></radialGradient>
+</defs>
+<circle cx="200" cy="200" r="194" fill="url(#rim)"/>
+<circle cx="200" cy="200" r="194" fill="none" stroke="#0b1a4a" stroke-opacity=".12" stroke-width="2"/>
+<circle cx="200" cy="200" r="150" fill="#0b1a4a" fill-opacity=".08"/>
+<circle cx="200" cy="203" r="142" fill="url(#well)"/>
+<circle cx="200" cy="203" r="142" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+<rect x="122" y="122" width="156" height="156" rx="12" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7"/><path d="M161 122v156M200 122v156M239 122v156" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3" opacity=".6"/><rect x="134" y="138" width="132" height="34" rx="6" fill="#fff"/><rect x="134" y="184" width="54" height="80" rx="6" fill="#fff" opacity=".75"/><circle cx="234" cy="224" r="28" fill="#fff" opacity=".9"/>
+<ellipse cx="140" cy="110" rx="70" ry="26" fill="#fff" opacity=".22" transform="rotate(-28 140 110)"/>
+</svg>
