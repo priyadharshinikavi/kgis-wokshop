@@ -3,6 +3,7 @@
 import * as React from "react";
 import { BookmarkCheck } from "lucide-react";
 import SushiConveyorMenu from "@/components/ui/sushi-conveyor-menu";
+import { asset } from "@/lib/base-path";
 import type { ConveyorDish } from "@/components/ui/sushi-conveyor-menu";
 
 /** Today's agenda. Each topic rides the belt as a "plate"; the ring colour marks the stage of the design process. */
@@ -14,7 +15,7 @@ export const WORKSHOP_TOPICS: ConveyorDish[] = [
     tier: 1,
     description: "How designers learn what users need: domain and competitor research, questionnaires, interviews, surveys, personas and empathy maps.",
     details: ["Personas", "Empathy map", "Interviews", "Surveys"],
-    image: "/plates/ux-research.svg",
+    image: asset("/plates/ux-research.svg"),
   },
   {
     id: "user-flow",
@@ -23,7 +24,7 @@ export const WORKSHOP_TOPICS: ConveyorDish[] = [
     tier: 1,
     description: "Map every step a user takes, from sign-up to goal, using information architecture, sitemaps and task flows in FigJam.",
     details: ["Information architecture", "Sitemap", "FigJam"],
-    image: "/plates/user-flow.svg",
+    image: asset("/plates/user-flow.svg"),
   },
   {
     id: "wireframes",
@@ -32,7 +33,7 @@ export const WORKSHOP_TOPICS: ConveyorDish[] = [
     tier: 2,
     description: "From quick paper sketches to grey-box Balsamiq screens to polished layouts, and when to use each level.",
     details: ["Paper sketching", "Balsamiq", "Miro"],
-    image: "/plates/wireframes.svg",
+    image: asset("/plates/wireframes.svg"),
   },
   {
     id: "figma-tools",
@@ -41,7 +42,7 @@ export const WORKSHOP_TOPICS: ConveyorDish[] = [
     tier: 2,
     description: "A hands-on tour of Figma: frames, auto layout, the pen tool, components and how teams work together in one file.",
     details: ["Frames", "Auto layout", "Pen tool", "Plugins"],
-    image: "/plates/figma-tools.svg",
+    image: asset("/plates/figma-tools.svg"),
   },
   {
     id: "ui-design",
@@ -50,7 +51,7 @@ export const WORKSHOP_TOPICS: ConveyorDish[] = [
     tier: 3,
     description: "Turning wireframes into visual screens: typography, colour theory and the 60-30-10 rule, and hierarchy.",
     details: ["Typography", "Colour psychology", "60-30-10 rule"],
-    image: "/plates/ui-design.svg",
+    image: asset("/plates/ui-design.svg"),
   },
   {
     id: "layouts-grids",
@@ -59,7 +60,7 @@ export const WORKSHOP_TOPICS: ConveyorDish[] = [
     tier: 3,
     description: "Column grids, spacing systems and shapes that keep mobile and web screens balanced and responsive.",
     details: ["8-pt spacing", "Column grids", "Responsive"],
-    image: "/plates/layouts-grids.svg",
+    image: asset("/plates/layouts-grids.svg"),
   },
   {
     id: "ui-components",
@@ -68,7 +69,7 @@ export const WORKSHOP_TOPICS: ConveyorDish[] = [
     tier: 4,
     description: "Buttons, inputs, badges and icons as reusable components: the start of a design system, following Material Design.",
     details: ["Design system", "Material Design", "Icons"],
-    image: "/plates/ui-components.svg",
+    image: asset("/plates/ui-components.svg"),
   },
   {
     id: "prototype",
@@ -77,7 +78,7 @@ export const WORKSHOP_TOPICS: ConveyorDish[] = [
     tier: 5,
     description: "Design real mobile screens and wire them into a clickable prototype you can test with users.",
     details: ["Mobile UI", "Interactions", "Usability testing"],
-    image: "/plates/prototype.svg",
+    image: asset("/plates/prototype.svg"),
   },
 ];
 

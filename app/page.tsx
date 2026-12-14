@@ -30,6 +30,7 @@ import {
 } from "lucide-react";
 import { Counter, GlobeScene, Reveal, ScrollScene, TiltCard } from "@/components/site/interactive";
 import { BuildSection } from "@/components/site/build-section";
+import { asset } from "@/lib/base-path";
 import { WorkshopBelt } from "@/components/site/workshop-belt";
 import { FeedbackQr } from "@/components/site/feedback-qr";
 
@@ -123,7 +124,7 @@ export default function Home() {
       <header className="fixed inset-x-0 top-0 z-40 border-b border-border/60 bg-background/95">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
           <a href="#top" className="flex items-center" aria-label="Pumo Technovation, back to top">
-            <Image src="/pumo-logo-dark.png" alt="Pumo Technovation" width={1360} height={232} priority className="h-8 w-auto sm:h-10" />
+            <Image src={asset("/pumo-logo-dark.png")} alt="Pumo Technovation" width={1360} height={232} priority className="h-8 w-auto sm:h-10" />
           </a>
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Sections">
             {NAV.map((n) => (
@@ -576,7 +577,7 @@ export default function Home() {
           </div>
 
           <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 text-sm text-muted-foreground sm:flex-row">
-            <Image src="/pumo-logo-dark.png" alt="Pumo Technovation" width={1360} height={232} className="h-10 w-auto" />
+            <Image src={asset("/pumo-logo-dark.png")} alt="Pumo Technovation" width={1360} height={232} className="h-10 w-auto" />
             <p>© 2026 Pumo Technovation India Pvt Ltd · UI/UX workshop at {COLLEGE}</p>
           </div>
         </div>
